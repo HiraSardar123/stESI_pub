@@ -1,4 +1,4 @@
-// File: /home/zik/UniStuff/FYP/stESI_pub/frontend/app/api/analyze-eeg/route.ts
+// File: C:\Users\Mc\stESI_pub\frontend\app\api\analyze-eeg\route.ts
 import * as entry from '../../../../../app/api/analyze-eeg/route.js'
 import type { NextRequest } from 'next/server.js'
 

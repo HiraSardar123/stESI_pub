@@ -15,6 +15,11 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/api/analyze-eeg/route.js"
+    ],
+    "/eeg-source-localization/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/eeg-source-localization/page.js"
     ]
   }
 }

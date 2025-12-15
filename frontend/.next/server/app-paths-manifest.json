@@ -1,4 +1,4 @@
 {
-  "/api/analyze-eeg/route": "app/api/analyze-eeg/route.js",
-  "/page": "app/page.js"
+  "/page": "app/page.js",
+  "/eeg-source-localization/page": "app/eeg-source-localization/page.js"
 }

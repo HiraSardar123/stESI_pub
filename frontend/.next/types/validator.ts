@@ -47,6 +47,15 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
 }
 
 
+// Validate ../../app/eeg-source-localization/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/eeg-source-localization">> = Specific
+  const handler = {} as typeof import("../../app/eeg-source-localization/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../app/page.tsx
 {
   type __IsExpected<Specific extends AppPageConfig<"/">> = Specific

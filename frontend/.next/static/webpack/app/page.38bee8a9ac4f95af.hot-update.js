@@ -1,0 +1,21 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdate_N_E"]("app/page",{
+
+/***/ "(app-pages-browser)/./app/mainpage.module.css":
+/*!*********************************!*\
+  !*** ./app/mainpage.module.css ***!
+  \*********************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval(__webpack_require__.ts("// extracted by mini-css-extract-plugin\nmodule.exports = {\"container\":\"mainpage_container__uSIg1\",\"heading\":\"mainpage_heading__C3cVz\",\"subheading\":\"mainpage_subheading__UqgUL\",\"introList\":\"mainpage_introList__qt_0o\",\"problemList\":\"mainpage_problemList__DbWyA\",\"whoList\":\"mainpage_whoList__MNKlH\",\"sdgList\":\"mainpage_sdgList__bnKWJ\",\"gapList\":\"mainpage_gapList__A7imN\",\"litReview\":\"mainpage_litReview__4FIFU\",\"buttonContainer\":\"mainpage_buttonContainer__epNZm\",\"eegButton\":\"mainpage_eegButton__EMztO\"};\n    if(true) {\n      // 1765821963149\n      var cssReload = __webpack_require__(/*! ./node_modules/.pnpm/next@15.5.4_@babel+core@7.2_b8f28178b53a12dce40b01a030886a9a/node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js */ \"(app-pages-browser)/./node_modules/.pnpm/next@15.5.4_@babel+core@7.2_b8f28178b53a12dce40b01a030886a9a/node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js\")(module.id, {\"publicPath\":\"/_next/\",\"esModule\":false,\"locals\":true});\n      module.hot.dispose(cssReload);\n      \n    }\n  \nmodule.exports.__checksum = \"b8d209f3cd60\"\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL2FwcC9tYWlucGFnZS5tb2R1bGUuY3NzIiwibWFwcGluZ3MiOiJBQUFBO0FBQ0Esa0JBQWtCO0FBQ2xCLE9BQU8sSUFBVTtBQUNqQjtBQUNBLHNCQUFzQixtQkFBTyxDQUFDLHdXQUFvTSxjQUFjLHNEQUFzRDtBQUN0UyxNQUFNLFVBQVU7QUFDaEI7QUFDQTtBQUNBO0FBQ0EseUJBQXlCIiwic291cmNlcyI6WyJDOlxcVXNlcnNcXE1jXFxzdEVTSV9wdWJcXGZyb250ZW5kXFxhcHBcXG1haW5wYWdlLm1vZHVsZS5jc3MiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gZXh0cmFjdGVkIGJ5IG1pbmktY3NzLWV4dHJhY3QtcGx1Z2luXG5tb2R1bGUuZXhwb3J0cyA9IHtcImNvbnRhaW5lclwiOlwibWFpbnBhZ2VfY29udGFpbmVyX191U0lnMVwiLFwiaGVhZGluZ1wiOlwibWFpbnBhZ2VfaGVhZGluZ19fQzNjVnpcIixcInN1YmhlYWRpbmdcIjpcIm1haW5wYWdlX3N1YmhlYWRpbmdfX1VxZ1VMXCIsXCJpbnRyb0xpc3RcIjpcIm1haW5wYWdlX2ludHJvTGlzdF9fcXRfMG9cIixcInByb2JsZW1MaXN0XCI6XCJtYWlucGFnZV9wcm9ibGVtTGlzdF9fRGJXeUFcIixcIndob0xpc3RcIjpcIm1haW5wYWdlX3dob0xpc3RfX01OS2xIXCIsXCJzZGdMaXN0XCI6XCJtYWlucGFnZV9zZGdMaXN0X19ibktXSlwiLFwiZ2FwTGlzdFwiOlwibWFpbnBhZ2VfZ2FwTGlzdF9fQTdpbU5cIixcImxpdFJldmlld1wiOlwibWFpbnBhZ2VfbGl0UmV2aWV3X180RklGVVwiLFwiYnV0dG9uQ29udGFpbmVyXCI6XCJtYWlucGFnZV9idXR0b25Db250YWluZXJfX2VwTlptXCIsXCJlZWdCdXR0b25cIjpcIm1haW5wYWdlX2VlZ0J1dHRvbl9fRU16dE9cIn07XG4gICAgaWYobW9kdWxlLmhvdCkge1xuICAgICAgLy8gMTc2NTgyMTk2MzE0OVxuICAgICAgdmFyIGNzc1JlbG9hZCA9IHJlcXVpcmUoXCJDOi9Vc2Vycy9NYy9zdEVTSV9wdWIvZnJvbnRlbmQvbm9kZV9tb2R1bGVzLy5wbnBtL25leHRAMTUuNS40X0BiYWJlbCtjb3JlQDcuMl9iOGYyODE3OGI1M2ExMmRjZTQwYjAxYTAzMDg4NmE5YS9ub2RlX21vZHVsZXMvbmV4dC9kaXN0L2NvbXBpbGVkL21pbmktY3NzLWV4dHJhY3QtcGx1Z2luL2htci9ob3RNb2R1bGVSZXBsYWNlbWVudC5qc1wiKShtb2R1bGUuaWQsIHtcInB1YmxpY1BhdGhcIjpcIi9fbmV4dC9cIixcImVzTW9kdWxlXCI6ZmFsc2UsXCJsb2NhbHNcIjp0cnVlfSk7XG4gICAgICBtb2R1bGUuaG90LmRpc3Bvc2UoY3NzUmVsb2FkKTtcbiAgICAgIFxuICAgIH1cbiAgXG5tb2R1bGUuZXhwb3J0cy5fX2NoZWNrc3VtID0gXCJiOGQyMDlmM2NkNjBcIlxuIl0sIm5hbWVzIjpbXSwiaWdub3JlTGlzdCI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///(app-pages-browser)/./app/mainpage.module.css\n"));
+
+/***/ })
+
+});

@@ -1,4 +1,4 @@
-// File: /home/zik/UniStuff/FYP/stESI_pub/frontend/app/page.tsx
+// File: C:\Users\Mc\stESI_pub\frontend\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
